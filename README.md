@@ -19,7 +19,8 @@
 
 | 路径 | 说明 |
 | --- | --- |
-| `main.tex` | 主文档入口 |
+| `main.tex` | 编译入口（`\input{elegantbook-cn-adobe.tex}`） |
+| `elegantbook-cn-adobe.tex` | 主文档内容 |
 | `elegantbook.cls` | 类文件（含 `./fonts/` 西文字体与 bbding/adforn 回退） |
 | `elegantbook-cn-adobe-fonts.tex` | Adobe 中文 OTF 设置 |
 | `references.bib` | 示例文献 |
