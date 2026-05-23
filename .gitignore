@@ -1,0 +1,25 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.xdv
+*.dvi
+# PDFs (regenerate in TeXbrain)
+*.pdf
+
+# OS / editor
+.DS_Store
+*.swp
+*~
+
+# fonts/*.otf are tracked intentionally for BusyTeX clone-and-go
